@@ -1,0 +1,51 @@
+{
+  "total_fights": 1,
+  "total_points": 2,
+  "max_possible_points": 3,
+  "win_loss_correct": 1,
+  "method_correct": 1,
+  "round_correct": 0,
+  "win_loss_accuracy": 100.0,
+  "method_accuracy": 100.0,
+  "round_accuracy": 0.0,
+  "by_weight_class": {
+    "Featherweight": {
+      "total": 1,
+      "correct": 1,
+      "points": 2
+    }
+  },
+  "confidence_buckets": {
+    "50-59": {
+      "predictions": 0,
+      "correct": 0
+    },
+    "60-69": {
+      "predictions": 0,
+      "correct": 0
+    },
+    "70-79": {
+      "predictions": 1,
+      "correct": 1
+    },
+    "80-89": {
+      "predictions": 0,
+      "correct": 0
+    },
+    "90-100": {
+      "predictions": 0,
+      "correct": 0
+    }
+  },
+  "events_graded": [
+    {
+      "fight": "Kevin Vallejos vs Josh Emmett",
+      "event": "UFC Test | March 2026",
+      "predicted": "Kevin Vallejos",
+      "actual": "Kevin Vallejos",
+      "correct": true,
+      "points": 2,
+      "graded_at": "2026-03-15T22:41:00.888138+00:00"
+    }
+  ]
+}

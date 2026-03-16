@@ -1,0 +1,71 @@
+[
+  {
+    "id": "max_holloway_vs_charles_oliveira_20260315_224053",
+    "predicted_at": "2026-03-15T22:40:53.331793+00:00",
+    "event": "UFC Test | March 2026",
+    "fighter_a": "Max Holloway",
+    "fighter_b": "Charles Oliveira",
+    "division": "Lightweight",
+    "predicted_winner": "Max Holloway",
+    "confidence": 76,
+    "predicted_method": "Decision",
+    "predicted_round": "Goes to decision",
+    "prob_a": 0.7629,
+    "dimension_scores": {
+      "output_edge": 5.24,
+      "accuracy_edge": 0.0151,
+      "strike_defense": 0.096,
+      "power": -0.07,
+      "grappling_offense": -0.0184,
+      "grappling_defense": 0.265
+    },
+    "weights_used": {
+      "output_edge": 0.25,
+      "accuracy_edge": 0.2,
+      "power": 0.1,
+      "grappling_offense": 0.2,
+      "grappling_defense": 0.15,
+      "strike_defense": 0.1
+    },
+    "graded": false,
+    "actual_winner": null,
+    "actual_method": null,
+    "actual_round": null,
+    "points_earned": null
+  },
+  {
+    "id": "kevin_vallejos_vs_josh_emmett_20260315_224057",
+    "predicted_at": "2026-03-15T22:40:57.116684+00:00",
+    "event": "UFC Test | March 2026",
+    "fighter_a": "Kevin Vallejos",
+    "fighter_b": "Josh Emmett",
+    "division": "Featherweight",
+    "predicted_winner": "Kevin Vallejos",
+    "confidence": 74,
+    "predicted_method": "KO/TKO",
+    "predicted_round": "R3",
+    "prob_a": 0.7449,
+    "dimension_scores": {
+      "output_edge": 1.04,
+      "accuracy_edge": 0.0404,
+      "strike_defense": -0.009,
+      "power": 0.75,
+      "grappling_offense": 0.1449,
+      "grappling_defense": 0.462
+    },
+    "weights_used": {
+      "output_edge": 0.22,
+      "accuracy_edge": 0.22,
+      "power": 0.08,
+      "grappling_offense": 0.2,
+      "grappling_defense": 0.15,
+      "strike_defense": 0.13
+    },
+    "graded": true,
+    "actual_winner": "Kevin Vallejos",
+    "actual_method": "KO/TKO",
+    "actual_round": 1,
+    "points_earned": 2,
+    "graded_at": "2026-03-15T22:41:00.886941+00:00"
+  }
+]
